@@ -1,0 +1,7 @@
+{
+	"pck_name" : "FixDefectOnlyCrash",
+	"name" : "Fix Only Defect",
+	"author" : "Fang_Chu",
+	"description" : "Fixed the bug where selecting a character other than Defect with the \"Only Defect\" mod would cause the game to crash.",
+	"version": "1.0.0"
+}
